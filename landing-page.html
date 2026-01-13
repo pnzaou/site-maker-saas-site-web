@@ -1,0 +1,1587 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- SEO Meta Tags -->
+    <title>SiteBuilder Pro - Créez votre site web sans coder en quelques minutes</title>
+    <meta name="description"
+        content="Créez facilement votre site vitrine ou e-commerce professionnel sans compétences techniques. Templates modernes, éditeur drag & drop, hébergement inclus.">
+    <meta name="keywords"
+        content="création site web, site sans code, no-code, créateur de site, site vitrine, site e-commerce, builder site web">
+    <meta name="author" content="SiteBuilder Pro">
+    <meta name="robots" content="index, follow">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://sitebuilder-pro.com/">
+    <meta property="og:title" content="SiteBuilder Pro - Créez votre site web sans coder">
+    <meta property="og:description"
+        content="Créez facilement votre site vitrine ou e-commerce professionnel sans compétences techniques.">
+    <meta property="og:image" content="https://sitebuilder-pro.com/og-image.jpg">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://sitebuilder-pro.com/">
+    <meta property="twitter:title" content="SiteBuilder Pro - Créez votre site web sans coder">
+    <meta property="twitter:description"
+        content="Créez facilement votre site vitrine ou e-commerce professionnel sans compétences techniques.">
+    <meta property="twitter:image" content="https://sitebuilder-pro.com/twitter-image.jpg">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="/favicon.png">
+    <link rel="canonical" href="https://sitebuilder-pro.com/">
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Custom Tailwind Config -->
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    animation: {
+                        'float': 'float 3s ease-in-out infinite',
+                    },
+                    keyframes: {
+                        float: {
+                            '0%, 100%': { transform: 'translateY(0)' },
+                            '50%': { transform: 'translateY(-10px)' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            transition: background-color 0.3s ease, color 0.3s ease;
+        }
+
+        .gradient-text {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+    </style>
+
+    <!-- Schema.org structured data -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "SoftwareApplication",
+        "name": "SiteBuilder Pro",
+        "applicationCategory": "WebApplication",
+        "description": "Créez facilement votre site vitrine ou e-commerce professionnel sans compétences techniques.",
+        "offers": {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "EUR"
+        },
+        "aggregateRating": {
+            "@type": "AggregateRating",
+            "ratingValue": "4.8",
+            "ratingCount": "2547"
+        }
+    }
+    </script>
+</head>
+
+<body class="scroll-smooth antialiased bg-white dark:bg-gray-900 text-gray-900 dark:text-gray-100">
+
+    <!-- Navigation -->
+    <nav class="fixed top-0 w-full bg-white/95 dark:bg-gray-900/95 backdrop-blur-md shadow-sm z-50 transition-all duration-300"
+        id="navbar">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <!-- Logo -->
+                <div class="flex items-center space-x-2 cursor-pointer">
+                    <div
+                        class="w-10 h-10 bg-gradient-to-br from-blue-600 to-purple-600 rounded-lg flex items-center justify-center shadow-lg">
+                        <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M13 10V3L4 14h7v7l9-11h-7z"></path>
+                        </svg>
+                    </div>
+                    <span class="text-xl font-bold gradient-text">SiteBuilder Pro</span>
+                </div>
+
+                <!-- Desktop Navigation -->
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#fonctionnalites"
+                        class="text-gray-700 dark:text-gray-300 hover:text-blue-600 dark:hover:text-blue-400 transition-colors font-medium"
+                        data-i18n="nav.features">Fonctionnalités</a>
+                    <a href="#templates"
+                        class="text-gray-700 dark:text-gray-300 hover:text-blue-600 dark:hover:text-blue-400 transition-colors font-medium"
+                        data-i18n="nav.templates">Templates</a>
+                    <a href="#tarifs"
+                        class="text-gray-700 dark:text-gray-300 hover:text-blue-600 dark:hover:text-blue-400 transition-colors font-medium"
+                        data-i18n="nav.pricing">Tarifs</a>
+                    <a href="#temoignages"
+                        class="text-gray-700 dark:text-gray-300 hover:text-blue-600 dark:hover:text-blue-400 transition-colors font-medium"
+                        data-i18n="nav.testimonials">Témoignages</a>
+                    <a href="#"
+                        class="text-gray-700 dark:text-gray-300 hover:text-blue-600 dark:hover:text-blue-400 transition-colors font-medium"
+                        data-i18n="nav.login">Connexion</a>
+
+                    <!-- Theme Toggle -->
+                    <button id="theme-toggle"
+                        class="p-2 rounded-lg bg-gray-100 dark:bg-gray-800 hover:bg-gray-200 dark:hover:bg-gray-700 transition-colors">
+                        <svg id="theme-toggle-light-icon" class="w-5 h-5 hidden" fill="currentColor"
+                            viewBox="0 0 20 20">
+                            <path
+                                d="M10 2a1 1 0 011 1v1a1 1 0 11-2 0V3a1 1 0 011-1zm4 8a4 4 0 11-8 0 4 4 0 018 0zm-.464 4.95l.707.707a1 1 0 001.414-1.414l-.707-.707a1 1 0 00-1.414 1.414zm2.12-10.607a1 1 0 010 1.414l-.706.707a1 1 0 11-1.414-1.414l.707-.707a1 1 0 011.414 0zM17 11a1 1 0 100-2h-1a1 1 0 100 2h1zm-7 4a1 1 0 011 1v1a1 1 0 11-2 0v-1a1 1 0 011-1zM5.05 6.464A1 1 0 106.465 5.05l-.708-.707a1 1 0 00-1.414 1.414l.707.707zm1.414 8.486l-.707.707a1 1 0 01-1.414-1.414l.707-.707a1 1 0 011.414 1.414zM4 11a1 1 0 100-2H3a1 1 0 000 2h1z">
+                            </path>
+                        </svg>
+                        <svg id="theme-toggle-dark-icon" class="w-5 h-5 hidden" fill="currentColor" viewBox="0 0 20 20">
+                            <path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"></path>
+                        </svg>
+                    </button>
+
+                    <!-- Language Toggle -->
+                    <button id="lang-toggle"
+                        class="p-2 rounded-lg bg-gray-100 dark:bg-gray-800 hover:bg-gray-200 dark:hover:bg-gray-700 transition-colors font-semibold text-sm">
+                        <span id="current-lang">FR</span>
+                    </button>
+
+                    <a href="/app"
+                        class="bg-gradient-to-r from-blue-600 to-purple-600 text-white px-6 py-2.5 rounded-lg hover:shadow-lg hover:scale-105 transition-all duration-300 font-semibold"
+                        data-i18n="nav.cta">
+                        Commencer gratuitement
+                    </a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <button class="md:hidden text-gray-700 dark:text-gray-300" id="mobile-menu-button">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M4 6h16M4 12h16M4 18h16"></path>
+                    </svg>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div class="hidden md:hidden bg-white dark:bg-gray-900 border-t dark:border-gray-800" id="mobile-menu">
+            <div class="px-4 py-4 space-y-3">
+                <a href="#fonctionnalites"
+                    class="block text-gray-700 dark:text-gray-300 hover:text-blue-600 dark:hover:text-blue-400 transition-colors font-medium"
+                    data-i18n="nav.features">Fonctionnalités</a>
+                <a href="#templates"
+                    class="block text-gray-700 dark:text-gray-300 hover:text-blue-600 dark:hover:text-blue-400 transition-colors font-medium"
+                    data-i18n="nav.templates">Templates</a>
+                <a href="#tarifs"
+                    class="block text-gray-700 dark:text-gray-300 hover:text-blue-600 dark:hover:text-blue-400 transition-colors font-medium"
+                    data-i18n="nav.pricing">Tarifs</a>
+                <a href="#temoignages"
+                    class="block text-gray-700 dark:text-gray-300 hover:text-blue-600 dark:hover:text-blue-400 transition-colors font-medium"
+                    data-i18n="nav.testimonials">Témoignages</a>
+                <a href="#"
+                    class="block text-gray-700 dark:text-gray-300 hover:text-blue-600 dark:hover:text-blue-400 transition-colors font-medium"
+                    data-i18n="nav.login">Connexion</a>
+
+                <div class="flex gap-2 pt-2">
+                    <button id="theme-toggle-mobile"
+                        class="flex-1 p-2 rounded-lg bg-gray-100 dark:bg-gray-800 hover:bg-gray-200 dark:hover:bg-gray-700 transition-colors">
+                        <svg id="theme-toggle-light-icon-mobile" class="w-5 h-5 mx-auto hidden" fill="currentColor"
+                            viewBox="0 0 20 20">
+                            <path
+                                d="M10 2a1 1 0 011 1v1a1 1 0 11-2 0V3a1 1 0 011-1zm4 8a4 4 0 11-8 0 4 4 0 018 0zm-.464 4.95l.707.707a1 1 0 001.414-1.414l-.707-.707a1 1 0 00-1.414 1.414zm2.12-10.607a1 1 0 010 1.414l-.706.707a1 1 0 11-1.414-1.414l.707-.707a1 1 0 011.414 0zM17 11a1 1 0 100-2h-1a1 1 0 100 2h1zm-7 4a1 1 0 011 1v1a1 1 0 11-2 0v-1a1 1 0 011-1zM5.05 6.464A1 1 0 106.465 5.05l-.708-.707a1 1 0 00-1.414 1.414l.707.707zm1.414 8.486l-.707.707a1 1 0 01-1.414-1.414l.707-.707a1 1 0 011.414 1.414zM4 11a1 1 0 100-2H3a1 1 0 000 2h1z">
+                            </path>
+                        </svg>
+                        <svg id="theme-toggle-dark-icon-mobile" class="w-5 h-5 mx-auto hidden" fill="currentColor"
+                            viewBox="0 0 20 20">
+                            <path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"></path>
+                        </svg>
+                    </button>
+                    <button id="lang-toggle-mobile"
+                        class="flex-1 p-2 rounded-lg bg-gray-100 dark:bg-gray-800 hover:bg-gray-200 dark:hover:bg-gray-700 transition-colors font-semibold text-sm">
+                        <span id="current-lang-mobile">FR</span>
+                    </button>
+                </div>
+
+                <a href="/app"
+                    class="block bg-gradient-to-r from-blue-600 to-purple-600 text-white px-6 py-3 rounded-lg text-center font-semibold"
+                    data-i18n="nav.cta">
+                    Commencer gratuitement
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative pt-32 pb-20 px-4 sm:px-6 lg:px-8 overflow-hidden">
+        <!-- Background Gradient -->
+        <div
+            class="absolute inset-0 bg-gradient-to-br from-blue-50 via-purple-50 to-pink-50 dark:from-gray-900 dark:via-purple-900/20 dark:to-pink-900/20 -z-10">
+        </div>
+
+        <!-- Animated Shapes -->
+        <div
+            class="absolute top-20 left-10 w-72 h-72 bg-purple-300 dark:bg-purple-600 rounded-full mix-blend-multiply dark:mix-blend-soft-light filter blur-xl opacity-20 animate-float">
+        </div>
+        <div class="absolute top-40 right-10 w-72 h-72 bg-blue-300 dark:bg-blue-600 rounded-full mix-blend-multiply dark:mix-blend-soft-light filter blur-xl opacity-20 animate-float"
+            style="animation-delay: 1s;"></div>
+
+        <div class="max-w-7xl mx-auto">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <!-- Left Content -->
+                <div class="text-center lg:text-left">
+                    <!-- Badge -->
+                    <div
+                        class="inline-flex items-center space-x-2 bg-blue-100 dark:bg-blue-900/50 text-blue-700 dark:text-blue-300 px-4 py-2 rounded-full text-sm font-semibold mb-6">
+                        <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
+                            <path
+                                d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z">
+                            </path>
+                        </svg>
+                        <span data-i18n="hero.badge">Noté 4.8/5 par plus de 2500 utilisateurs</span>
+                    </div>
+
+                    <h1
+                        class="text-5xl sm:text-6xl lg:text-7xl font-extrabold text-gray-900 dark:text-white mb-6 leading-tight">
+                        <span data-i18n="hero.title1">Créez votre site web</span>
+                        <span class="gradient-text block mt-2" data-i18n="hero.title2">sans coder</span>
+                    </h1>
+
+                    <p class="text-xl text-gray-600 dark:text-gray-400 mb-8 leading-relaxed max-w-2xl mx-auto lg:mx-0"
+                        data-i18n="hero.subtitle">
+                        Transformez votre idée en site professionnel en quelques minutes. Templates modernes, éditeur
+                        intuitif et hébergement inclus. Aucune compétence technique requise.
+                    </p>
+
+                    <!-- CTA Buttons -->
+                    <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start mb-8">
+                        <a href="/app"
+                            class="group bg-gradient-to-r from-blue-600 to-purple-600 text-white px-8 py-4 rounded-xl hover:shadow-2xl hover:scale-105 transition-all duration-300 font-bold text-lg flex items-center justify-center">
+                            <span data-i18n="hero.cta">Commencer gratuitement</span>
+                            <svg class="w-5 h-5 ml-2 group-hover:translate-x-1 transition-transform" fill="none"
+                                stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M13 7l5 5m0 0l-5 5m5-5H6"></path>
+                            </svg>
+                        </a>
+                        <a href="#demo"
+                            class="bg-white dark:bg-gray-800 text-gray-700 dark:text-gray-300 px-8 py-4 rounded-xl hover:shadow-lg transition-all duration-300 font-bold text-lg border-2 border-gray-200 dark:border-gray-700 hover:border-blue-600 dark:hover:border-blue-500"
+                            data-i18n="hero.demo">
+                            Voir la démo
+                        </a>
+                    </div>
+
+                    <!-- Trust Indicators -->
+                    <div
+                        class="flex flex-wrap items-center justify-center lg:justify-start gap-6 text-sm text-gray-600 dark:text-gray-400">
+                        <div class="flex items-center space-x-2">
+                            <svg class="w-5 h-5 text-green-500" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd"
+                                    d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"
+                                    clip-rule="evenodd"></path>
+                            </svg>
+                            <span class="font-medium" data-i18n="hero.trust1">Aucune carte bancaire requise</span>
+                        </div>
+                        <div class="flex items-center space-x-2">
+                            <svg class="w-5 h-5 text-green-500" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd"
+                                    d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"
+                                    clip-rule="evenodd"></path>
+                            </svg>
+                            <span class="font-medium" data-i18n="hero.trust2">Setup en 5 minutes</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Image/Visual -->
+                <div class="relative">
+                    <div class="relative z-10">
+                        <!-- Mockup Browser Window -->
+                        <div
+                            class="bg-white dark:bg-gray-800 rounded-2xl shadow-2xl overflow-hidden border border-gray-200 dark:border-gray-700">
+                            <!-- Browser Bar -->
+                            <div
+                                class="bg-gray-100 dark:bg-gray-900 px-4 py-3 flex items-center space-x-2 border-b dark:border-gray-700">
+                                <div class="flex space-x-2">
+                                    <div class="w-3 h-3 rounded-full bg-red-500"></div>
+                                    <div class="w-3 h-3 rounded-full bg-yellow-500"></div>
+                                    <div class="w-3 h-3 rounded-full bg-green-500"></div>
+                                </div>
+                                <div class="flex-1 mx-4">
+                                    <div
+                                        class="bg-white dark:bg-gray-700 rounded-lg px-4 py-1.5 text-sm text-gray-500 dark:text-gray-400">
+                                        monsite.com
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- Content Preview -->
+                            <div
+                                class="p-8 bg-gradient-to-br from-blue-50 to-purple-50 dark:from-gray-700 dark:to-purple-900/30">
+                                <div class="space-y-4">
+                                    <div class="h-4 bg-gradient-to-r from-blue-400 to-purple-400 rounded w-3/4"></div>
+                                    <div class="h-4 bg-gray-300 dark:bg-gray-600 rounded w-1/2"></div>
+                                    <div
+                                        class="h-32 bg-gradient-to-br from-blue-200 to-purple-200 dark:from-blue-800 dark:to-purple-800 rounded-lg">
+                                    </div>
+                                    <div class="grid grid-cols-3 gap-4">
+                                        <div class="h-20 bg-white dark:bg-gray-600 rounded-lg shadow"></div>
+                                        <div class="h-20 bg-white dark:bg-gray-600 rounded-lg shadow"></div>
+                                        <div class="h-20 bg-white dark:bg-gray-600 rounded-lg shadow"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Floating Elements -->
+                    <div
+                        class="absolute -top-6 -right-6 bg-white dark:bg-gray-800 rounded-xl shadow-xl p-4 animate-float border border-gray-200 dark:border-gray-700">
+                        <div class="flex items-center space-x-3">
+                            <div
+                                class="w-12 h-12 bg-green-100 dark:bg-green-900/50 rounded-lg flex items-center justify-center">
+                                <svg class="w-6 h-6 text-green-600 dark:text-green-400" fill="none"
+                                    stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M5 13l4 4L19 7"></path>
+                                </svg>
+                            </div>
+                            <div>
+                                <p class="text-sm font-semibold text-gray-900 dark:text-white"
+                                    data-i18n="hero.floating.title">Site publié !</p>
+                                <p class="text-xs text-gray-500 dark:text-gray-400" data-i18n="hero.floating.subtitle">
+                                    En ligne en 2 min</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="fonctionnalites" class="py-20 px-4 sm:px-6 lg:px-8 bg-white dark:bg-gray-900">
+        <div class="max-w-7xl mx-auto">
+            <!-- Section Header -->
+            <div class="text-center mb-16">
+                <h2 class="text-4xl sm:text-5xl font-extrabold text-gray-900 dark:text-white mb-4"
+                    data-i18n="features.title">
+                    Tout ce dont vous avez besoin
+                </h2>
+                <p class="text-xl text-gray-600 dark:text-gray-400 max-w-3xl mx-auto" data-i18n="features.subtitle">
+                    Des fonctionnalités puissantes pour créer un site professionnel sans aucune compétence technique
+                </p>
+            </div>
+
+            <!-- Features Grid -->
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Feature 1 -->
+                <div
+                    class="bg-white dark:bg-gray-800 rounded-2xl p-8 shadow-lg hover:shadow-2xl transition-all duration-300 hover:-translate-y-2 border border-gray-100 dark:border-gray-700">
+                    <div
+                        class="w-14 h-14 bg-gradient-to-br from-blue-500 to-blue-600 rounded-xl flex items-center justify-center mb-6 shadow-lg">
+                        <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M7 21a4 4 0 01-4-4V5a2 2 0 012-2h4a2 2 0 012 2v12a4 4 0 01-4 4zm0 0h12a2 2 0 002-2v-4a2 2 0 00-2-2h-2.343M11 7.343l1.657-1.657a2 2 0 012.828 0l2.829 2.829a2 2 0 010 2.828l-8.486 8.485M7 17h.01">
+                            </path>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 dark:text-white mb-3"
+                        data-i18n="features.feature1.title">Éditeur Drag & Drop</h3>
+                    <p class="text-gray-600 dark:text-gray-400" data-i18n="features.feature1.description">Créez votre
+                        site en glissant-déposant des éléments. Interface intuitive accessible à tous, même sans
+                        expérience.</p>
+                </div>
+
+                <!-- Feature 2 -->
+                <div
+                    class="bg-white dark:bg-gray-800 rounded-2xl p-8 shadow-lg hover:shadow-2xl transition-all duration-300 hover:-translate-y-2 border border-gray-100 dark:border-gray-700">
+                    <div
+                        class="w-14 h-14 bg-gradient-to-br from-purple-500 to-purple-600 rounded-xl flex items-center justify-center mb-6 shadow-lg">
+                        <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M4 5a1 1 0 011-1h14a1 1 0 011 1v2a1 1 0 01-1 1H5a1 1 0 01-1-1V5zM4 13a1 1 0 011-1h6a1 1 0 011 1v6a1 1 0 01-1 1H5a1 1 0 01-1-1v-6zM16 13a1 1 0 011-1h2a1 1 0 011 1v6a1 1 0 01-1 1h-2a1 1 0 01-1-1v-6z">
+                            </path>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 dark:text-white mb-3"
+                        data-i18n="features.feature2.title">Templates Professionnels</h3>
+                    <p class="text-gray-600 dark:text-gray-400" data-i18n="features.feature2.description">Plus de 50
+                        templates modernes et personnalisables pour tous les secteurs d'activité. Prêts à l'emploi.</p>
+                </div>
+
+                <!-- Feature 3 -->
+                <div
+                    class="bg-white dark:bg-gray-800 rounded-2xl p-8 shadow-lg hover:shadow-2xl transition-all duration-300 hover:-translate-y-2 border border-gray-100 dark:border-gray-700">
+                    <div
+                        class="w-14 h-14 bg-gradient-to-br from-pink-500 to-pink-600 rounded-xl flex items-center justify-center mb-6 shadow-lg">
+                        <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M12 18h.01M8 21h8a2 2 0 002-2V5a2 2 0 00-2-2H8a2 2 0 00-2 2v14a2 2 0 002 2z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 dark:text-white mb-3"
+                        data-i18n="features.feature3.title">100% Responsive</h3>
+                    <p class="text-gray-600 dark:text-gray-400" data-i18n="features.feature3.description">Votre site
+                        s'adapte automatiquement à tous les écrans : ordinateur, tablette et mobile. Design parfait
+                        partout.</p>
+                </div>
+
+                <!-- Feature 4 -->
+                <div
+                    class="bg-white dark:bg-gray-800 rounded-2xl p-8 shadow-lg hover:shadow-2xl transition-all duration-300 hover:-translate-y-2 border border-gray-100 dark:border-gray-700">
+                    <div
+                        class="w-14 h-14 bg-gradient-to-br from-indigo-500 to-indigo-600 rounded-xl flex items-center justify-center mb-6 shadow-lg">
+                        <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z">
+                            </path>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 dark:text-white mb-3"
+                        data-i18n="features.feature4.title">E-commerce Intégré</h3>
+                    <p class="text-gray-600 dark:text-gray-400" data-i18n="features.feature4.description">Vendez en
+                        ligne facilement : catalogue produits, panier, paiement sécurisé et gestion des commandes
+                        inclus.</p>
+                </div>
+
+                <!-- Feature 5 -->
+                <div
+                    class="bg-white dark:bg-gray-800 rounded-2xl p-8 shadow-lg hover:shadow-2xl transition-all duration-300 hover:-translate-y-2 border border-gray-100 dark:border-gray-700">
+                    <div
+                        class="w-14 h-14 bg-gradient-to-br from-green-500 to-green-600 rounded-xl flex items-center justify-center mb-6 shadow-lg">
+                        <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M13 10V3L4 14h7v7l9-11h-7z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 dark:text-white mb-3"
+                        data-i18n="features.feature5.title">Performance Optimale</h3>
+                    <p class="text-gray-600 dark:text-gray-400" data-i18n="features.feature5.description">Sites
+                        ultra-rapides hébergés sur un CDN mondial. Temps de chargement minimal pour une meilleure
+                        expérience.</p>
+                </div>
+
+                <!-- Feature 6 -->
+                <div
+                    class="bg-white dark:bg-gray-800 rounded-2xl p-8 shadow-lg hover:shadow-2xl transition-all duration-300 hover:-translate-y-2 border border-gray-100 dark:border-gray-700">
+                    <div
+                        class="w-14 h-14 bg-gradient-to-br from-yellow-500 to-yellow-600 rounded-xl flex items-center justify-center mb-6 shadow-lg">
+                        <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z">
+                            </path>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 dark:text-white mb-3"
+                        data-i18n="features.feature6.title">Sécurité & SSL</h3>
+                    <p class="text-gray-600 dark:text-gray-400" data-i18n="features.feature6.description">Certificat SSL
+                        gratuit, sauvegardes automatiques et sécurité de niveau entreprise pour protéger vos données.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section - À insérer APRÈS la section "Features" et AVANT la section "Pricing" -->
+    <section id="temoignages"
+        class="py-20 px-4 sm:px-6 lg:px-8 bg-gradient-to-br from-blue-50 via-purple-50 to-pink-50 dark:from-gray-900 dark:via-purple-900/10 dark:to-pink-900/10 relative overflow-hidden">
+        <!-- Decorative elements -->
+        <div
+            class="absolute top-0 left-0 w-96 h-96 bg-blue-200 dark:bg-blue-900 rounded-full mix-blend-multiply dark:mix-blend-soft-light filter blur-3xl opacity-20 -translate-x-1/2 -translate-y-1/2">
+        </div>
+        <div
+            class="absolute bottom-0 right-0 w-96 h-96 bg-purple-200 dark:bg-purple-900 rounded-full mix-blend-multiply dark:mix-blend-soft-light filter blur-3xl opacity-20 translate-x-1/2 translate-y-1/2">
+        </div>
+
+        <div class="max-w-7xl mx-auto relative z-10">
+            <!-- Section Header -->
+            <div class="text-center mb-16">
+                <div
+                    class="inline-flex items-center space-x-2 bg-purple-100 dark:bg-purple-900/50 text-purple-700 dark:text-purple-300 px-4 py-2 rounded-full text-sm font-semibold mb-4">
+                    <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
+                        <path
+                            d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z">
+                        </path>
+                    </svg>
+                    <span data-i18n="testimonials.badge">Ils nous font confiance</span>
+                </div>
+                <h2 class="text-4xl sm:text-5xl font-extrabold text-gray-900 dark:text-white mb-4"
+                    data-i18n="testimonials.title">
+                    Ce que disent nos utilisateurs
+                </h2>
+                <p class="text-xl text-gray-600 dark:text-gray-400 max-w-3xl mx-auto" data-i18n="testimonials.subtitle">
+                    Découvrez comment SiteBuilder Pro a transformé leur présence en ligne
+                </p>
+            </div>
+
+            <!-- Testimonials Grid -->
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Testimonial 1 -->
+                <div
+                    class="bg-white dark:bg-gray-800 rounded-2xl p-8 shadow-xl hover:shadow-2xl transition-all duration-300 hover:-translate-y-2 border border-gray-100 dark:border-gray-700">
+                    <!-- Rating Stars -->
+                    <div class="flex items-center space-x-1 mb-4">
+                        <svg class="w-5 h-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20">
+                            <path
+                                d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z">
+                            </path>
+                        </svg>
+                        <svg class="w-5 h-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20">
+                            <path
+                                d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z">
+                            </path>
+                        </svg>
+                        <svg class="w-5 h-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20">
+                            <path
+                                d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z">
+                            </path>
+                        </svg>
+                        <svg class="w-5 h-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20">
+                            <path
+                                d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z">
+                            </path>
+                        </svg>
+                        <svg class="w-5 h-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20">
+                            <path
+                                d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z">
+                            </path>
+                        </svg>
+                    </div>
+
+                    <!-- Quote Icon -->
+                    <svg class="w-10 h-10 text-blue-500 dark:text-blue-400 mb-4 opacity-50" fill="currentColor"
+                        viewBox="0 0 24 24">
+                        <path
+                            d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z" />
+                    </svg>
+
+                    <!-- Testimonial Text -->
+                    <p class="text-gray-700 dark:text-gray-300 mb-6 leading-relaxed"
+                        data-i18n="testimonials.testimonial1.text">
+                        "J'ai lancé mon site e-commerce en moins d'une journée. L'interface est incroyablement intuitive
+                        et le résultat est ultra professionnel. Mes ventes ont explosé !"
+                    </p>
+
+                    <!-- Author Info -->
+                    <div class="flex items-center space-x-4">
+                        <div
+                            class="w-12 h-12 bg-gradient-to-br from-blue-500 to-purple-500 rounded-full flex items-center justify-center text-white font-bold text-lg shadow-lg">
+                            SM
+                        </div>
+                        <div>
+                            <p class="font-bold text-gray-900 dark:text-white"
+                                data-i18n="testimonials.testimonial1.name">Sophie Martin</p>
+                            <p class="text-sm text-gray-600 dark:text-gray-400"
+                                data-i18n="testimonials.testimonial1.role">Fondatrice, Boutique Bio</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial 2 -->
+                <div
+                    class="bg-white dark:bg-gray-800 rounded-2xl p-8 shadow-xl hover:shadow-2xl transition-all duration-300 hover:-translate-y-2 border border-gray-100 dark:border-gray-700">
+                    <div class="flex items-center space-x-1 mb-4">
+                        <svg class="w-5 h-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20">
+                            <path
+                                d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z">
+                            </path>
+                        </svg>
+                        <svg class="w-5 h-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20">
+                            <path
+                                d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z">
+                            </path>
+                        </svg>
+                        <svg class="w-5 h-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20">
+                            <path
+                                d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z">
+                            </path>
+                        </svg>
+                        <svg class="w-5 h-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20">
+                            <path
+                                d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z">
+                            </path>
+                        </svg>
+                        <svg class="w-5 h-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20">
+                            <path
+                                d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z">
+                            </path>
+                        </svg>
+                    </div>
+
+                    <svg class="w-10 h-10 text-purple-500 dark:text-purple-400 mb-4 opacity-50" fill="currentColor"
+                        viewBox="0 0 24 24">
+                        <path
+                            d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z" />
+                    </svg>
+
+                    <p class="text-gray-700 dark:text-gray-300 mb-6 leading-relaxed"
+                        data-i18n="testimonials.testimonial2.text">
+                        "En tant qu'agence, on utilise SiteBuilder Pro pour tous nos clients. C'est un gain de temps
+                        énorme et la qualité est au rendez-vous. Nos clients adorent !"
+                    </p>
+
+                    <div class="flex items-center space-x-4">
+                        <div
+                            class="w-12 h-12 bg-gradient-to-br from-purple-500 to-pink-500 rounded-full flex items-center justify-center text-white font-bold text-lg shadow-lg">
+                            JD
+                        </div>
+                        <div>
+                            <p class="font-bold text-gray-900 dark:text-white"
+                                data-i18n="testimonials.testimonial2.name">Jean Dupont</p>
+                            <p class="text-sm text-gray-600 dark:text-gray-400"
+                                data-i18n="testimonials.testimonial2.role">CEO, Digital Agency</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial 3 -->
+                <div
+                    class="bg-white dark:bg-gray-800 rounded-2xl p-8 shadow-xl hover:shadow-2xl transition-all duration-300 hover:-translate-y-2 border border-gray-100 dark:border-gray-700">
+                    <div class="flex items-center space-x-1 mb-4">
+                        <svg class="w-5 h-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20">
+                            <path
+                                d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z">
+                            </path>
+                        </svg>
+                        <svg class="w-5 h-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20">
+                            <path
+                                d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z">
+                            </path>
+                        </svg>
+                        <svg class="w-5 h-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20">
+                            <path
+                                d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z">
+                            </path>
+                        </svg>
+                        <svg class="w-5 h-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20">
+                            <path
+                                d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z">
+                            </path>
+                        </svg>
+                        <svg class="w-5 h-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20">
+                            <path
+                                d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z">
+                            </path>
+                        </svg>
+                    </div>
+
+                    <svg class="w-10 h-10 text-pink-500 dark:text-pink-400 mb-4 opacity-50" fill="currentColor"
+                        viewBox="0 0 24 24">
+                        <path
+                            d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z" />
+                    </svg>
+
+                    <p class="text-gray-700 dark:text-gray-300 mb-6 leading-relaxed"
+                        data-i18n="testimonials.testimonial3.text">
+                        "Parfait pour les débutants ! Je n'avais aucune connaissance en web et j'ai créé un site
+                        magnifique pour mon restaurant. Les templates sont superbes."
+                    </p>
+
+                    <div class="flex items-center space-x-4">
+                        <div
+                            class="w-12 h-12 bg-gradient-to-br from-pink-500 to-orange-500 rounded-full flex items-center justify-center text-white font-bold text-lg shadow-lg">
+                            ML
+                        </div>
+                        <div>
+                            <p class="font-bold text-gray-900 dark:text-white"
+                                data-i18n="testimonials.testimonial3.name">Marie Lefebvre</p>
+                            <p class="text-sm text-gray-600 dark:text-gray-400"
+                                data-i18n="testimonials.testimonial3.role">Propriétaire, Le Petit Bistrot</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial 4 -->
+                <div
+                    class="bg-white dark:bg-gray-800 rounded-2xl p-8 shadow-xl hover:shadow-2xl transition-all duration-300 hover:-translate-y-2 border border-gray-100 dark:border-gray-700">
+                    <div class="flex items-center space-x-1 mb-4">
+                        <svg class="w-5 h-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20">
+                            <path
+                                d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z">
+                            </path>
+                        </svg>
+                        <svg class="w-5 h-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20">
+                            <path
+                                d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z">
+                            </path>
+                        </svg>
+                        <svg class="w-5 h-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20">
+                            <path
+                                d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z">
+                            </path>
+                        </svg>
+                        <svg class="w-5 h-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20">
+                            <path
+                                d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z">
+                            </path>
+                        </svg>
+                        <svg class="w-5 h-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20">
+                            <path
+                                d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z">
+                            </path>
+                        </svg>
+                    </div>
+
+                    <svg class="w-10 h-10 text-indigo-500 dark:text-indigo-400 mb-4 opacity-50" fill="currentColor"
+                        viewBox="0 0 24 24">
+                        <path
+                            d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z" />
+                    </svg>
+
+                    <p class="text-gray-700 dark:text-gray-300 mb-6 leading-relaxed"
+                        data-i18n="testimonials.testimonial4.text">
+                        "Le rapport qualité-prix est imbattable. Pour le prix d'un café par mois, j'ai un site pro avec
+                        tout ce qu'il faut. Je recommande vivement !"
+                    </p>
+
+                    <div class="flex items-center space-x-4">
+                        <div
+                            class="w-12 h-12 bg-gradient-to-br from-indigo-500 to-blue-500 rounded-full flex items-center justify-center text-white font-bold text-lg shadow-lg">
+                            AR
+                        </div>
+                        <div>
+                            <p class="font-bold text-gray-900 dark:text-white"
+                                data-i18n="testimonials.testimonial4.name">Alexandre Rousseau</p>
+                            <p class="text-sm text-gray-600 dark:text-gray-400"
+                                data-i18n="testimonials.testimonial4.role">Photographe Freelance</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial 5 -->
+                <div
+                    class="bg-white dark:bg-gray-800 rounded-2xl p-8 shadow-xl hover:shadow-2xl transition-all duration-300 hover:-translate-y-2 border border-gray-100 dark:border-gray-700">
+                    <div class="flex items-center space-x-1 mb-4">
+                        <svg class="w-5 h-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20">
+                            <path
+                                d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z">
+                            </path>
+                        </svg>
+                        <svg class="w-5 h-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20">
+                            <path
+                                d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z">
+                            </path>
+                        </svg>
+                        <svg class="w-5 h-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20">
+                            <path
+                                d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z">
+                            </path>
+                        </svg>
+                        <svg class="w-5 h-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20">
+                            <path
+                                d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z">
+                            </path>
+                        </svg>
+                        <svg class="w-5 h-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20">
+                            <path
+                                d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z">
+                            </path>
+                        </svg>
+                    </div>
+
+                    <svg class="w-10 h-10 text-green-500 dark:text-green-400 mb-4 opacity-50" fill="currentColor"
+                        viewBox="0 0 24 24">
+                        <path
+                            d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z" />
+                    </svg>
+
+                    <p class="text-gray-700 dark:text-gray-300 mb-6 leading-relaxed"
+                        data-i18n="testimonials.testimonial5.text">
+                        "La performance du site est excellente ! Temps de chargement ultra rapide. Mes clients
+                        apprécient vraiment la navigation fluide. Bravo !"
+                    </p>
+
+                    <div class="flex items-center space-x-4">
+                        <div
+                            class="w-12 h-12 bg-gradient-to-br from-green-500 to-teal-500 rounded-full flex items-center justify-center text-white font-bold text-lg shadow-lg">
+                            CB
+                        </div>
+                        <div>
+                            <p class="font-bold text-gray-900 dark:text-white"
+                                data-i18n="testimonials.testimonial5.name">Claire Bernard</p>
+                            <p class="text-sm text-gray-600 dark:text-gray-400"
+                                data-i18n="testimonials.testimonial5.role">Coach Sportive</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial 6 -->
+                <div
+                    class="bg-white dark:bg-gray-800 rounded-2xl p-8 shadow-xl hover:shadow-2xl transition-all duration-300 hover:-translate-y-2 border border-gray-100 dark:border-gray-700">
+                    <div class="flex items-center space-x-1 mb-4">
+                        <svg class="w-5 h-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20">
+                            <path
+                                d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z">
+                            </path>
+                        </svg>
+                        <svg class="w-5 h-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20">
+                            <path
+                                d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z">
+                            </path>
+                        </svg>
+                        <svg class="w-5 h-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20">
+                            <path
+                                d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z">
+                            </path>
+                        </svg>
+                        <svg class="w-5 h-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20">
+                            <path
+                                d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z">
+                            </path>
+                        </svg>
+                        <svg class="w-5 h-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20">
+                            <path
+                                d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z">
+                            </path>
+                        </svg>
+                    </div>
+
+                    <svg class="w-10 h-10 text-orange-500 dark:text-orange-400 mb-4 opacity-50" fill="currentColor"
+                        viewBox="0 0 24 24">
+                        <path
+                            d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z" />
+                    </svg>
+
+                    <p class="text-gray-700 dark:text-gray-300 mb-6 leading-relaxed"
+                        data-i18n="testimonials.testimonial6.text">
+                        "Le support client est réactif et très compétent. J'ai eu une réponse à ma question en moins de
+                        2 heures. Service au top !"
+                    </p>
+
+                    <div class="flex items-center space-x-4">
+                        <div
+                            class="w-12 h-12 bg-gradient-to-br from-orange-500 to-red-500 rounded-full flex items-center justify-center text-white font-bold text-lg shadow-lg">
+                            TP
+                        </div>
+                        <div>
+                            <p class="font-bold text-gray-900 dark:text-white"
+                                data-i18n="testimonials.testimonial6.name">Thomas Petit</p>
+                            <p class="text-sm text-gray-600 dark:text-gray-400"
+                                data-i18n="testimonials.testimonial6.role">Designer Graphique</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Stats Section -->
+            <div class="mt-20 grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+                <div
+                    class="bg-white/50 dark:bg-gray-800/50 backdrop-blur-sm rounded-2xl p-6 border border-gray-200 dark:border-gray-700">
+                    <div class="text-4xl font-extrabold text-blue-600 dark:text-blue-400 mb-2">10K+</div>
+                    <p class="text-gray-700 dark:text-gray-300 font-medium" data-i18n="testimonials.stats.users">
+                        Utilisateurs actifs</p>
+                </div>
+                <div
+                    class="bg-white/50 dark:bg-gray-800/50 backdrop-blur-sm rounded-2xl p-6 border border-gray-200 dark:border-gray-700">
+                    <div class="text-4xl font-extrabold text-purple-600 dark:text-purple-400 mb-2">50K+</div>
+                    <p class="text-gray-700 dark:text-gray-300 font-medium" data-i18n="testimonials.stats.sites">Sites
+                        créés</p>
+                </div>
+                <div
+                    class="bg-white/50 dark:bg-gray-800/50 backdrop-blur-sm rounded-2xl p-6 border border-gray-200 dark:border-gray-700">
+                    <div class="text-4xl font-extrabold text-pink-600 dark:text-pink-400 mb-2">4.8/5</div>
+                    <p class="text-gray-700 dark:text-gray-300 font-medium" data-i18n="testimonials.stats.rating">Note
+                        moyenne</p>
+                </div>
+                <div
+                    class="bg-white/50 dark:bg-gray-800/50 backdrop-blur-sm rounded-2xl p-6 border border-gray-200 dark:border-gray-700">
+                    <div class="text-4xl font-extrabold text-green-600 dark:text-green-400 mb-2">99%</div>
+                    <p class="text-gray-700 dark:text-gray-300 font-medium" data-i18n="testimonials.stats.satisfaction">
+                        Satisfaction client</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="tarifs" class="py-20 px-4 sm:px-6 lg:px-8 bg-gray-50 dark:bg-gray-800">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl sm:text-5xl font-extrabold text-gray-900 dark:text-white mb-4"
+                    data-i18n="pricing.title">
+                    Tarifs simples et transparents
+                </h2>
+                <p class="text-xl text-gray-600 dark:text-gray-400 max-w-3xl mx-auto" data-i18n="pricing.subtitle">
+                    Commencez gratuitement, passez à un plan payant quand vous êtes prêt
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto">
+                <!-- Free Plan -->
+                <div
+                    class="bg-white dark:bg-gray-900 rounded-2xl p-8 shadow-lg border-2 border-gray-200 dark:border-gray-700 hover:border-blue-500 dark:hover:border-blue-500 transition-all duration-300">
+                    <h3 class="text-2xl font-bold text-gray-900 dark:text-white mb-2" data-i18n="pricing.free.name">
+                        Gratuit</h3>
+                    <div class="mb-6">
+                        <span class="text-5xl font-extrabold text-gray-900 dark:text-white">0€</span>
+                        <span class="text-gray-600 dark:text-gray-400" data-i18n="pricing.free.period">/mois</span>
+                    </div>
+                    <p class="text-gray-600 dark:text-gray-400 mb-6" data-i18n="pricing.free.description">Parfait pour
+                        découvrir la plateforme</p>
+                    <ul class="space-y-4 mb-8">
+                        <li class="flex items-start">
+                            <svg class="w-6 h-6 text-green-500 mr-3 flex-shrink-0" fill="none" stroke="currentColor"
+                                viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M5 13l4 4L19 7"></path>
+                            </svg>
+                            <span class="text-gray-700 dark:text-gray-300" data-i18n="pricing.free.feature1">1 site
+                                web</span>
+                        </li>
+                        <li class="flex items-start">
+                            <svg class="w-6 h-6 text-green-500 mr-3 flex-shrink-0" fill="none" stroke="currentColor"
+                                viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M5 13l4 4L19 7"></path>
+                            </svg>
+                            <span class="text-gray-700 dark:text-gray-300" data-i18n="pricing.free.feature2">5 pages
+                                maximum</span>
+                        </li>
+                        <li class="flex items-start">
+                            <svg class="w-6 h-6 text-green-500 mr-3 flex-shrink-0" fill="none" stroke="currentColor"
+                                viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M5 13l4 4L19 7"></path>
+                            </svg>
+                            <span class="text-gray-700 dark:text-gray-300" data-i18n="pricing.free.feature3">Templates
+                                de base</span>
+                        </li>
+                    </ul>
+                    <a href="/app"
+                        class="block w-full text-center bg-gray-100 dark:bg-gray-800 text-gray-900 dark:text-white px-6 py-3 rounded-xl hover:bg-gray-200 dark:hover:bg-gray-700 transition-all duration-300 font-bold"
+                        data-i18n="pricing.free.cta">
+                        Commencer gratuitement
+                    </a>
+                </div>
+
+                <!-- Pro Plan - Featured -->
+                <div
+                    class="bg-gradient-to-br from-blue-600 to-purple-600 rounded-2xl p-8 shadow-2xl transform scale-105 relative">
+                    <div class="absolute -top-4 left-1/2 transform -translate-x-1/2">
+                        <span class="bg-yellow-400 text-gray-900 px-4 py-1 rounded-full text-sm font-bold shadow-lg"
+                            data-i18n="pricing.pro.badge">
+                            LE PLUS POPULAIRE
+                        </span>
+                    </div>
+                    <h3 class="text-2xl font-bold text-white mb-2" data-i18n="pricing.pro.name">Pro</h3>
+                    <div class="mb-6">
+                        <span class="text-5xl font-extrabold text-white">19€</span>
+                        <span class="text-blue-100" data-i18n="pricing.pro.period">/mois</span>
+                    </div>
+                    <p class="text-blue-100 mb-6" data-i18n="pricing.pro.description">Pour les entrepreneurs sérieux</p>
+                    <ul class="space-y-4 mb-8">
+                        <li class="flex items-start">
+                            <svg class="w-6 h-6 text-white mr-3 flex-shrink-0" fill="none" stroke="currentColor"
+                                viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M5 13l4 4L19 7"></path>
+                            </svg>
+                            <span class="text-white font-medium" data-i18n="pricing.pro.feature1">5 sites web</span>
+                        </li>
+                        <li class="flex items-start">
+                            <svg class="w-6 h-6 text-white mr-3 flex-shrink-0" fill="none" stroke="currentColor"
+                                viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M5 13l4 4L19 7"></path>
+                            </svg>
+                            <span class="text-white font-medium" data-i18n="pricing.pro.feature2">Pages
+                                illimitées</span>
+                        </li>
+                        <li class="flex items-start">
+                            <svg class="w-6 h-6 text-white mr-3 flex-shrink-0" fill="none" stroke="currentColor"
+                                viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M5 13l4 4L19 7"></path>
+                            </svg>
+                            <span class="text-white font-medium" data-i18n="pricing.pro.feature3">E-commerce
+                                basique</span>
+                        </li>
+                    </ul>
+                    <a href="/app"
+                        class="block w-full text-center bg-white text-blue-600 px-6 py-3 rounded-xl hover:shadow-2xl hover:scale-105 transition-all duration-300 font-bold"
+                        data-i18n="pricing.pro.cta">
+                        Essayer 14 jours gratuits
+                    </a>
+                </div>
+
+                <!-- Business Plan -->
+                <div
+                    class="bg-white dark:bg-gray-900 rounded-2xl p-8 shadow-lg border-2 border-gray-200 dark:border-gray-700 hover:border-purple-500 dark:hover:border-purple-500 transition-all duration-300">
+                    <h3 class="text-2xl font-bold text-gray-900 dark:text-white mb-2" data-i18n="pricing.business.name">
+                        Business</h3>
+                    <div class="mb-6">
+                        <span class="text-5xl font-extrabold text-gray-900 dark:text-white">49€</span>
+                        <span class="text-gray-600 dark:text-gray-400" data-i18n="pricing.business.period">/mois</span>
+                    </div>
+                    <p class="text-gray-600 dark:text-gray-400 mb-6" data-i18n="pricing.business.description">Pour les
+                        agences et équipes</p>
+                    <ul class="space-y-4 mb-8">
+                        <li class="flex items-start">
+                            <svg class="w-6 h-6 text-green-500 mr-3 flex-shrink-0" fill="none" stroke="currentColor"
+                                viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M5 13l4 4L19 7"></path>
+                            </svg>
+                            <span class="text-gray-700 dark:text-gray-300" data-i18n="pricing.business.feature1">Sites
+                                illimités</span>
+                        </li>
+                        <li class="flex items-start">
+                            <svg class="w-6 h-6 text-green-500 mr-3 flex-shrink-0" fill="none" stroke="currentColor"
+                                viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M5 13l4 4L19 7"></path>
+                            </svg>
+                            <span class="text-gray-700 dark:text-gray-300" data-i18n="pricing.business.feature2">Tout de
+                                Pro +</span>
+                        </li>
+                        <li class="flex items-start">
+                            <svg class="w-6 h-6 text-green-500 mr-3 flex-shrink-0" fill="none" stroke="currentColor"
+                                viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M5 13l4 4L19 7"></path>
+                            </svg>
+                            <span class="text-gray-700 dark:text-gray-300"
+                                data-i18n="pricing.business.feature3">E-commerce avancé</span>
+                        </li>
+                    </ul>
+                    <a href="/app"
+                        class="block w-full text-center bg-gray-900 dark:bg-gray-100 text-white dark:text-gray-900 px-6 py-3 rounded-xl hover:bg-gray-800 dark:hover:bg-gray-200 transition-all duration-300 font-bold"
+                        data-i18n="pricing.business.cta">
+                        Démarrer maintenant
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final CTA -->
+    <section class="py-20 px-4 sm:px-6 lg:px-8 bg-gradient-to-br from-blue-600 via-purple-600 to-pink-600">
+        <div class="max-w-4xl mx-auto text-center">
+            <h2 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-white mb-6" data-i18n="cta.title">
+                Prêt à créer votre site web ?
+            </h2>
+            <p class="text-xl sm:text-2xl text-blue-100 mb-8 max-w-2xl mx-auto" data-i18n="cta.subtitle">
+                Rejoignez plus de 10 000 entrepreneurs qui ont déjà lancé leur site avec SiteBuilder Pro
+            </p>
+            <a href="/app"
+                class="inline-flex items-center bg-white text-blue-600 px-10 py-5 rounded-xl hover:shadow-2xl hover:scale-105 transition-all duration-300 font-bold text-xl">
+                <span data-i18n="cta.button">Commencer gratuitement</span>
+                <svg class="w-6 h-6 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7l5 5m0 0l-5 5m5-5H6">
+                    </path>
+                </svg>
+            </a>
+            <p class="text-blue-100 text-sm mt-6" data-i18n="cta.features">
+                ✓ Aucune carte bancaire requise ✓ Setup en 5 minutes ✓ Annulez quand vous voulez
+            </p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 dark:bg-black text-gray-300 dark:text-gray-400 py-12 px-4 sm:px-6 lg:px-8">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid md:grid-cols-4 gap-8 mb-8">
+                <!-- Company Info -->
+                <div>
+                    <div class="flex items-center space-x-2 mb-4">
+                        <div
+                            class="w-10 h-10 bg-gradient-to-br from-blue-600 to-purple-600 rounded-lg flex items-center justify-center">
+                            <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M13 10V3L4 14h7v7l9-11h-7z"></path>
+                            </svg>
+                        </div>
+                        <span class="text-xl font-bold text-white">SiteBuilder Pro</span>
+                    </div>
+                    <p class="text-sm text-gray-400" data-i18n="footer.description">
+                        Créez votre site web professionnel sans compétences techniques. Simple, rapide et puissant.
+                    </p>
+                </div>
+
+                <!-- Product -->
+                <div>
+                    <h4 class="text-white font-bold mb-4" data-i18n="footer.product.title">Produit</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="#fonctionnalites" class="hover:text-white transition-colors"
+                                data-i18n="footer.product.features">Fonctionnalités</a></li>
+                        <li><a href="#templates" class="hover:text-white transition-colors"
+                                data-i18n="footer.product.templates">Templates</a></li>
+                        <li><a href="#tarifs" class="hover:text-white transition-colors"
+                                data-i18n="footer.product.pricing">Tarifs</a></li>
+                    </ul>
+                </div>
+
+                <!-- Resources -->
+                <div>
+                    <h4 class="text-white font-bold mb-4" data-i18n="footer.resources.title">Ressources</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="#" class="hover:text-white transition-colors"
+                                data-i18n="footer.resources.documentation">Documentation</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors"
+                                data-i18n="footer.resources.tutorials">Tutoriels</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors"
+                                data-i18n="footer.resources.support">Support</a></li>
+                    </ul>
+                </div>
+
+                <!-- Company -->
+                <div>
+                    <h4 class="text-white font-bold mb-4" data-i18n="footer.company.title">Entreprise</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="#" class="hover:text-white transition-colors" data-i18n="footer.company.about">À
+                                propos</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors"
+                                data-i18n="footer.company.contact">Contact</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors"
+                                data-i18n="footer.company.privacy">Confidentialité</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="border-t border-gray-800 dark:border-gray-700 pt-8 text-center">
+                <p class="text-sm text-gray-400" data-i18n="footer.copyright">
+                    © 2026 SiteBuilder Pro. Tous droits réservés.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script>
+        // Translations
+        const translations = {
+            fr: {
+                nav: {
+                    features: "Fonctionnalités",
+                    templates: "Templates",
+                    pricing: "Tarifs",
+                    testimonials: "Témoignages",
+                    login: "Connexion",
+                    cta: "Commencer gratuitement"
+                },
+                hero: {
+                    badge: "Noté 4.8/5 par plus de 2500 utilisateurs",
+                    title1: "Créez votre site web",
+                    title2: "sans coder",
+                    subtitle: "Transformez votre idée en site professionnel en quelques minutes. Templates modernes, éditeur intuitif et hébergement inclus. Aucune compétence technique requise.",
+                    cta: "Commencer gratuitement",
+                    demo: "Voir la démo",
+                    trust1: "Aucune carte bancaire requise",
+                    trust2: "Setup en 5 minutes",
+                    floating: {
+                        title: "Site publié !",
+                        subtitle: "En ligne en 2 min"
+                    }
+                },
+                features: {
+                    title: "Tout ce dont vous avez besoin",
+                    subtitle: "Des fonctionnalités puissantes pour créer un site professionnel sans aucune compétence technique",
+                    feature1: {
+                        title: "Éditeur Drag & Drop",
+                        description: "Créez votre site en glissant-déposant des éléments. Interface intuitive accessible à tous, même sans expérience."
+                    },
+                    feature2: {
+                        title: "Templates Professionnels",
+                        description: "Plus de 50 templates modernes et personnalisables pour tous les secteurs d'activité. Prêts à l'emploi."
+                    },
+                    feature3: {
+                        title: "100% Responsive",
+                        description: "Votre site s'adapte automatiquement à tous les écrans : ordinateur, tablette et mobile. Design parfait partout."
+                    },
+                    feature4: {
+                        title: "E-commerce Intégré",
+                        description: "Vendez en ligne facilement : catalogue produits, panier, paiement sécurisé et gestion des commandes inclus."
+                    },
+                    feature5: {
+                        title: "Performance Optimale",
+                        description: "Sites ultra-rapides hébergés sur un CDN mondial. Temps de chargement minimal pour une meilleure expérience."
+                    },
+                    feature6: {
+                        title: "Sécurité & SSL",
+                        description: "Certificat SSL gratuit, sauvegardes automatiques et sécurité de niveau entreprise pour protéger vos données."
+                    }
+                },
+                pricing: {
+                    title: "Tarifs simples et transparents",
+                    subtitle: "Commencez gratuitement, passez à un plan payant quand vous êtes prêt",
+                    free: {
+                        name: "Gratuit",
+                        period: "/mois",
+                        description: "Parfait pour découvrir la plateforme",
+                        feature1: "1 site web",
+                        feature2: "5 pages maximum",
+                        feature3: "Templates de base",
+                        cta: "Commencer gratuitement"
+                    },
+                    pro: {
+                        badge: "LE PLUS POPULAIRE",
+                        name: "Pro",
+                        period: "/mois",
+                        description: "Pour les entrepreneurs sérieux",
+                        feature1: "5 sites web",
+                        feature2: "Pages illimitées",
+                        feature3: "E-commerce basique",
+                        cta: "Essayer 14 jours gratuits"
+                    },
+                    business: {
+                        name: "Business",
+                        period: "/mois",
+                        description: "Pour les agences et équipes",
+                        feature1: "Sites illimités",
+                        feature2: "Tout de Pro +",
+                        feature3: "E-commerce avancé",
+                        cta: "Démarrer maintenant"
+                    }
+                },
+                testimonials: {
+    badge: "Ils nous font confiance",
+    title: "Ce que disent nos utilisateurs",
+    subtitle: "Découvrez comment SiteBuilder Pro a transformé leur présence en ligne",
+    testimonial1: {
+        text: "J'ai lancé mon site e-commerce en moins d'une journée. L'interface est incroyablement intuitive et le résultat est ultra professionnel. Mes ventes ont explosé !",
+        name: "Sophie Martin",
+        role: "Fondatrice, Boutique Bio"
+    },
+    testimonial2: {
+        text: "En tant qu'agence, on utilise SiteBuilder Pro pour tous nos clients. C'est un gain de temps énorme et la qualité est au rendez-vous. Nos clients adorent !",
+        name: "Jean Dupont",
+        role: "CEO, Digital Agency"
+    },
+    testimonial3: {
+        text: "Parfait pour les débutants ! Je n'avais aucune connaissance en web et j'ai créé un site magnifique pour mon restaurant. Les templates sont superbes.",
+        name: "Marie Lefebvre",
+        role: "Propriétaire, Le Petit Bistrot"
+    },
+    testimonial4: {
+        text: "Le rapport qualité-prix est imbattable. Pour le prix d'un café par mois, j'ai un site pro avec tout ce qu'il faut. Je recommande vivement !",
+        name: "Alexandre Rousseau",
+        role: "Photographe Freelance"
+    },
+    testimonial5: {
+        text: "La performance du site est excellente ! Temps de chargement ultra rapide. Mes clients apprécient vraiment la navigation fluide. Bravo !",
+        name: "Claire Bernard",
+        role: "Coach Sportive"
+    },
+    testimonial6: {
+        text: "Le support client est réactif et très compétent. J'ai eu une réponse à ma question en moins de 2 heures. Service au top !",
+        name: "Thomas Petit",
+        role: "Designer Graphique"
+    },
+    stats: {
+        users: "Utilisateurs actifs",
+        sites: "Sites créés",
+        rating: "Note moyenne",
+        satisfaction: "Satisfaction client"
+    }
+},
+                cta: {
+                    title: "Prêt à créer votre site web ?",
+                    subtitle: "Rejoignez plus de 10 000 entrepreneurs qui ont déjà lancé leur site avec SiteBuilder Pro",
+                    button: "Commencer gratuitement",
+                    features: "✓ Aucune carte bancaire requise  ✓ Setup en 5 minutes  ✓ Annulez quand vous voulez"
+                },
+                footer: {
+                    description: "Créez votre site web professionnel sans compétences techniques. Simple, rapide et puissant.",
+                    product: {
+                        title: "Produit",
+                        features: "Fonctionnalités",
+                        templates: "Templates",
+                        pricing: "Tarifs"
+                    },
+                    resources: {
+                        title: "Ressources",
+                        documentation: "Documentation",
+                        tutorials: "Tutoriels",
+                        support: "Support"
+                    },
+                    company: {
+                        title: "Entreprise",
+                        about: "À propos",
+                        contact: "Contact",
+                        privacy: "Confidentialité"
+                    },
+                    copyright: "© 2026 SiteBuilder Pro. Tous droits réservés."
+                }
+            },
+            en: {
+                nav: {
+                    features: "Features",
+                    templates: "Templates",
+                    pricing: "Pricing",
+                    testimonials: "Testimonials",
+                    login: "Login",
+                    cta: "Get Started Free"
+                },
+                hero: {
+                    badge: "Rated 4.8/5 by over 2500 users",
+                    title1: "Create your website",
+                    title2: "without coding",
+                    subtitle: "Transform your idea into a professional website in minutes. Modern templates, intuitive editor and hosting included. No technical skills required.",
+                    cta: "Get Started Free",
+                    demo: "View Demo",
+                    trust1: "No credit card required",
+                    trust2: "5 minute setup",
+                    floating: {
+                        title: "Site published!",
+                        subtitle: "Online in 2 min"
+                    }
+                },
+                features: {
+                    title: "Everything you need",
+                    subtitle: "Powerful features to create a professional website without any technical skills",
+                    feature1: {
+                        title: "Drag & Drop Editor",
+                        description: "Create your site by dragging and dropping elements. Intuitive interface accessible to everyone, even without experience."
+                    },
+                    feature2: {
+                        title: "Professional Templates",
+                        description: "Over 50 modern and customizable templates for all business sectors. Ready to use."
+                    },
+                    feature3: {
+                        title: "100% Responsive",
+                        description: "Your site automatically adapts to all screens: computer, tablet and mobile. Perfect design everywhere."
+                    },
+                    feature4: {
+                        title: "Integrated E-commerce",
+                        description: "Sell online easily: product catalog, shopping cart, secure payment and order management included."
+                    },
+                    feature5: {
+                        title: "Optimal Performance",
+                        description: "Ultra-fast sites hosted on a global CDN. Minimal loading time for a better experience."
+                    },
+                    feature6: {
+                        title: "Security & SSL",
+                        description: "Free SSL certificate, automatic backups and enterprise-level security to protect your data."
+                    }
+                },
+                testimonials: {
+    badge: "They trust us",
+    title: "What our users say",
+    subtitle: "Discover how SiteBuilder Pro transformed their online presence",
+    testimonial1: {
+        text: "I launched my e-commerce site in less than a day. The interface is incredibly intuitive and the result is ultra professional. My sales have exploded!",
+        name: "Sophie Martin",
+        role: "Founder, Organic Shop"
+    },
+    testimonial2: {
+        text: "As an agency, we use SiteBuilder Pro for all our clients. It's a huge time saver and the quality is there. Our clients love it!",
+        name: "Jean Dupont",
+        role: "CEO, Digital Agency"
+    },
+    testimonial3: {
+        text: "Perfect for beginners! I had no web knowledge and created a beautiful site for my restaurant. The templates are superb.",
+        name: "Marie Lefebvre",
+        role: "Owner, Le Petit Bistrot"
+    },
+    testimonial4: {
+        text: "The value for money is unbeatable. For the price of a coffee per month, I have a pro site with everything I need. Highly recommend!",
+        name: "Alexandre Rousseau",
+        role: "Freelance Photographer"
+    },
+    testimonial5: {
+        text: "Site performance is excellent! Ultra fast loading time. My clients really appreciate the smooth navigation. Bravo!",
+        name: "Claire Bernard",
+        role: "Sports Coach"
+    },
+    testimonial6: {
+        text: "Customer support is responsive and very competent. I got an answer to my question in less than 2 hours. Top service!",
+        name: "Thomas Petit",
+        role: "Graphic Designer"
+    },
+    stats: {
+        users: "Active users",
+        sites: "Sites created",
+        rating: "Average rating",
+        satisfaction: "Customer satisfaction"
+    }
+},
+                pricing: {
+                    title: "Simple and transparent pricing",
+                    subtitle: "Start free, upgrade to a paid plan when you're ready",
+                    free: {
+                        name: "Free",
+                        period: "/month",
+                        description: "Perfect to discover the platform",
+                        feature1: "1 website",
+                        feature2: "5 pages maximum",
+                        feature3: "Basic templates",
+                        cta: "Start for Free"
+                    },
+                    pro: {
+                        badge: "MOST POPULAR",
+                        name: "Pro",
+                        period: "/month",
+                        description: "For serious entrepreneurs",
+                        feature1: "5 websites",
+                        feature2: "Unlimited pages",
+                        feature3: "Basic e-commerce",
+                        cta: "Try 14 days free"
+                    },
+                    business: {
+                        name: "Business",
+                        period: "/month",
+                        description: "For agencies and teams",
+                        feature1: "Unlimited sites",
+                        feature2: "Everything in Pro +",
+                        feature3: "Advanced e-commerce",
+                        cta: "Get Started Now"
+                    }
+                },
+                cta: {
+                    title: "Ready to create your website?",
+                    subtitle: "Join over 10,000 entrepreneurs who have already launched their site with SiteBuilder Pro",
+                    button: "Get Started Free",
+                    features: "✓ No credit card required  ✓ 5 minute setup  ✓ Cancel anytime"
+                },
+                footer: {
+                    description: "Create your professional website without technical skills. Simple, fast and powerful.",
+                    product: {
+                        title: "Product",
+                        features: "Features",
+                        templates: "Templates",
+                        pricing: "Pricing"
+                    },
+                    resources: {
+                        title: "Resources",
+                        documentation: "Documentation",
+                        tutorials: "Tutorials",
+                        support: "Support"
+                    },
+                    company: {
+                        title: "Company",
+                        about: "About",
+                        contact: "Contact",
+                        privacy: "Privacy"
+                    },
+                    copyright: "© 2026 SiteBuilder Pro. All rights reserved."
+                }
+            }
+        };
+
+        // Get nested value from object using dot notation
+        function getNestedValue(obj, path) {
+            return path.split('.').reduce((curr, key) => curr?.[key], obj);
+        }
+
+        // Update page content based on language
+        function updateContent(lang) {
+            document.querySelectorAll('[data-i18n]').forEach(element => {
+                const key = element.getAttribute('data-i18n');
+                const translation = getNestedValue(translations[lang], key);
+                if (translation) {
+                    element.textContent = translation;
+                }
+            });
+
+            // Update HTML lang attribute
+            document.documentElement.lang = lang;
+
+            // Update language button text
+            document.getElementById('current-lang').textContent = lang.toUpperCase();
+            document.getElementById('current-lang-mobile').textContent = lang.toUpperCase();
+
+            // Store preference
+            localStorage.setItem('language', lang);
+        }
+
+        // Theme Toggle
+        function initTheme() {
+            const theme = localStorage.getItem('theme') || 'light';
+            if (theme === 'dark') {
+                document.documentElement.classList.add('dark');
+                document.getElementById('theme-toggle-dark-icon').classList.remove('hidden');
+                document.getElementById('theme-toggle-dark-icon-mobile').classList.remove('hidden');
+            } else {
+                document.getElementById('theme-toggle-light-icon').classList.remove('hidden');
+                document.getElementById('theme-toggle-light-icon-mobile').classList.remove('hidden');
+            }
+        }
+
+        function toggleTheme() {
+            if (document.documentElement.classList.contains('dark')) {
+                document.documentElement.classList.remove('dark');
+                localStorage.setItem('theme', 'light');
+                document.getElementById('theme-toggle-light-icon').classList.remove('hidden');
+                document.getElementById('theme-toggle-dark-icon').classList.add('hidden');
+                document.getElementById('theme-toggle-light-icon-mobile').classList.remove('hidden');
+                document.getElementById('theme-toggle-dark-icon-mobile').classList.add('hidden');
+            } else {
+                document.documentElement.classList.add('dark');
+                localStorage.setItem('theme', 'dark');
+                document.getElementById('theme-toggle-light-icon').classList.add('hidden');
+                document.getElementById('theme-toggle-dark-icon').classList.remove('hidden');
+                document.getElementById('theme-toggle-light-icon-mobile').classList.add('hidden');
+                document.getElementById('theme-toggle-dark-icon-mobile').classList.remove('hidden');
+            }
+        }
+
+        // Language Toggle
+        function toggleLanguage() {
+            const currentLang = localStorage.getItem('language') || 'fr';
+            const newLang = currentLang === 'fr' ? 'en' : 'fr';
+            updateContent(newLang);
+        }
+
+        // Initialize
+        document.addEventListener('DOMContentLoaded', () => {
+            initTheme();
+            const savedLang = localStorage.getItem('language') || 'fr';
+            updateContent(savedLang);
+
+            // Theme toggle listeners
+            document.getElementById('theme-toggle').addEventListener('click', toggleTheme);
+            document.getElementById('theme-toggle-mobile').addEventListener('click', toggleTheme);
+
+            // Language toggle listeners
+            document.getElementById('lang-toggle').addEventListener('click', toggleLanguage);
+            document.getElementById('lang-toggle-mobile').addEventListener('click', toggleLanguage);
+        });
+
+        // Mobile Menu Toggle
+        const mobileMenuButton = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        mobileMenuButton.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Smooth scroll for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                const href = this.getAttribute('href');
+                if (href !== '#' && href !== '#demo') {
+                    e.preventDefault();
+                    const target = document.querySelector(href);
+                    if (target) {
+                        target.scrollIntoView({
+                            behavior: 'smooth',
+                            block: 'start'
+                        });
+                        mobileMenu.classList.add('hidden');
+                    }
+                }
+            });
+        });
+
+        // Navbar scroll effect
+        const navbar = document.getElementById('navbar');
+        window.addEventListener('scroll', () => {
+            if (window.pageYOffset > 50) {
+                navbar.classList.add('shadow-lg');
+            } else {
+                navbar.classList.remove('shadow-lg');
+            }
+        });
+    </script>
+</body>
+
+</html>
